@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اختبار العين: أدخل أم لا؟</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12100e);--ink:light-dark(#17130f,#f3ede4);--mut:light-dark(#655d53,#b0a698);--ln:light-dark(#e6dfd4,#322c25);--gold:light-dark(#f2c230,#e0b02a);--up:light-dark(#0b8457,#35c48c);--dn:light-dark(#cc3340,#ff7480);--av:light-dark(#2458c5,#83aaff);--soft:light-dark(#f6f1e7,#211d18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1{font-size:clamp(20px,3.4vw,28px);line-height:1.15;margin:0}p{margin:6px 0}
+button{font:inherit;color:inherit;min-height:44px;border:0;border-radius:8px;background:var(--soft);padding:6px 14px;cursor:pointer}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--av);outline-offset:2px}
+svg{display:block;width:100%;direction:ltr}svg text{font:600 13px "IBM Plex Sans Arabic",Tahoma,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>header{background:var(--gold);color:#17130f}header>div{max-width:1100px;margin:auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:2px 18px;align-items:baseline;justify-content:space-between}#st{font-size:14px}
+#bar{height:6px;background:var(--soft)}#bar i{display:block;height:100%;width:0;background:var(--ink)}</style>
+<header><div><h1>أدخل أم لا أدخل؟</h1><span id="st" role="status">جارٍ التحميل…</span></div></header>
+<div id="bar" role="progressbar" aria-label="التقدم" aria-valuemin="0" aria-valuemax="200"><i></i></div>
+<style>main{max-width:1100px;margin:auto;padding:10px 16px 20px}.hd{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:space-between}#side{font-size:26px;font-weight:700;line-height:1.2;direction:ltr}#side.BUY{color:var(--up)}#side.SELL{color:var(--dn)}#meta{color:var(--mut);font-size:15px}
+h2{font-size:15px;margin:0;font-weight:600}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}.seg{display:flex;gap:4px}.seg button{font-size:14px;padding:4px 12px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#m1{height:clamp(250px,40vh,430px);border-block:1px solid var(--ln);margin-top:4px}#cx{height:clamp(170px,27vh,430px);border-block:1px solid var(--ln);margin-top:4px}
+@media(min-width:900px){#g{display:grid;grid-template-columns:3fr 2fr;gap:24px}#m1,#cx{height:clamp(300px,56vh,520px)}}</style>
+<main>
+<div class="hd"><span id="side">…</span><span id="meta"></span></div>
+<div id="g">
+<section><div class="row"><h2>الدقيقة: الأرجل ولحظة الدخول</h2><button id="lt" aria-pressed="true">إخفاء الخطوط</button></div><svg id="m1" role="img" aria-label="شموع الدقيقة"></svg></section>
+<section><div class="row"><h2 id="ct">ما قبل الشكل</h2><div class="seg"><button id="fk" aria-pressed="true">الساعة</button><button id="fq" aria-pressed="false">15 دقيقة</button></div></div><svg id="cx" role="img" aria-label="شموع الفريم الأعلى"></svg></section>
+</div>
+</main>
+<style>#act{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--ln)}#act>div{max-width:1100px;margin:auto;padding:10px 16px;display:grid;grid-template-columns:1fr 1fr auto;gap:10px}#act button{min-height:56px;font-weight:700;font-size:18px}#y{background:var(--ink)!important;color:var(--bg)!important}#n{box-shadow:inset 0 0 0 2px var(--ink);background:var(--bg)!important}#act [aria-pressed=true]{outline:4px solid var(--gold);outline-offset:0}#pv{font-size:15px!important;font-weight:600!important}</style>
+<div id="act"><div><button id="y" aria-pressed="false">أدخل</button><button id="n" aria-pressed="false">لا أدخل</button><button id="pv">رجوع</button></div></div>
+<style>footer{max-width:1100px;margin:auto;padding:16px 16px 40px}footer p{max-width:68ch}#snd h2{font-size:20px;margin-top:18px}.sb{display:flex;flex-wrap:wrap;gap:10px}#wa{min-height:44px;display:flex;align-items:center;padding:6px 18px;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}#out{width:100%;min-height:90px;font:16px/1.4 monospace;direction:ltr;text-align:left;background:var(--soft);color:inherit;border:0;border-radius:8px;padding:10px;margin-top:8px}</style>
+<footer>
+<p id="sm"></p>
+<p>قرر كأنها صفقة بمالك: انظر إلى الأرجل وإلى ما قبلها، ثم اختر. الرسم يتوقف عند لحظة الدخول، والنتيجة لا تظهر هنا حتى لا تؤثر في قرارك التالي. التاريخ والسعر الحقيقي مخفيان.</p>
+<p>قسّمها كما تريد، مثلاً 40 رسماً في اليوم. إجاباتك تُحفظ في هذا المتصفح، فأكمل من الجهاز والمتصفح نفسه ولا تستخدم التصفح الخفي. على الكمبيوتر: السهم الأيمن للدخول، والأيسر لعدم الدخول.</p>
+<section id="snd"><h2>الإرسال</h2><p>أرسل مرة واحدة فقط، بعد آخر رسم. لا داعي لإرسال كل رسم وحده.</p><div class="sb"><a id="wa" target="_blank" rel="noopener" href="https://wa.me/">إرسال عبر واتساب</a><button id="cp">نسخ الإجابات</button></div><textarea id="out" readonly aria-label="الإجابات كنص"></textarea></section>
+</footer>
+<script>
+{
+const $=i=>document.getElementById(i),KEY='legs-eye-f1',V=n=>`var(--${n})`;
+let D=[],A={},cur=0,lines=true,tf='k';
+try{A=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const st=t=>$('st').textContent=t;
+const cs=a=>{const r=[];for(let i=0;i<a.length;i+=4)r.push(a.slice(i,i+4));return r};
+function frame(s,c,lo,hi,R){const w=s.clientWidth,h=s.clientHeight,pad=(hi-lo)*.06||1;lo-=pad;hi+=pad;const n=c.length,X=i=>6+(i+.5)*(w-R-6)/n,Y=v=>12+(hi-v)/(hi-lo)*(h-24),b=Math.max(2,(w-R-6)/n*.64);
+  const g=c.map((q,i)=>{const k=V(q[3]>=q[0]?'up':'dn'),x=X(i),t=Y(Math.max(q[0],q[3])),u=Y(Math.min(q[0],q[3]));return `<path d="M${x} ${Y(q[1])}V${Y(q[2])}" stroke="${k}"/><rect x="${x-b/2}" y="${t}" width="${b}" height="${Math.max(1,u-t)}" fill="${k}"/>`}).join('');
+  return{w,h,X,Y,b,g}}
+const usd=v=>(Math.abs(v)/100).toFixed(1)+'$';
+function drawM(){
+  const p=D[cur],s=$('m1');if(!p||!s.clientWidth)return;
+  const c=cs(p.m),z=p.s==='BUY'?1:-1,stop=-z*p.R,tg=z*p.T,far=p.T>3.5*p.R;
+  let lo=Math.min(...c.map(q=>q[2]),stop),hi=Math.max(...c.map(q=>q[1]),stop);if(!far){lo=Math.min(lo,tg);hi=Math.max(hi,tg)}
+  const f=frame(s,c,lo,hi,84),{X,Y,w,h}=f;let g=f.g;const x0=X(p.p[0][0]),xe=X(p.p[4][0]),R=w-84;
+  const lab=(y,k,a,b)=>`<text x="${R+8}" y="${y+4}" fill="${V(k)}">${a}</text><text x="${w-2}" y="${y+4}" text-anchor="end" fill="${V(k)}">${b}</text>`;
+  if(lines){
+    g+=`<polyline points="${p.p.map(q=>X(q[0])+','+Y(q[1])).join(' ')}" fill="none" stroke="${V('av')}" stroke-width="2"/>`;
+    for(let k=0;k<4;k++){const x=(X(p.p[k][0])+X(p.p[k+1][0]))/2,y=(Y(p.p[k][1])+Y(p.p[k+1][1]))/2;g+=`<circle cx="${x}" cy="${y}" r="10" fill="${V('bg')}" stroke="${V('av')}" stroke-width="1.5"/><text x="${x}" y="${y+4.5}" text-anchor="middle" fill="${V('ink')}">${k+1}</text>`}
+    g+=`<path d="M${x0} ${Y(p.p[0][1])}H${xe}" stroke="${V('mut')}" stroke-width="1.5" stroke-dasharray="3 4"/>`;
+  }
+  g+=`<path d="M${xe} ${Y(0)}H${R+4}" stroke="${V('ink')}" stroke-width="1.5"/>`+`<text x="${R+8}" y="${Y(0)+4}" fill="${V('ink')}">${p.s}</text>`;
+  g+=`<path d="M${X(p.p[3][0])} ${Y(stop)}H${R+4}" stroke="${V('dn')}" stroke-width="1.5" stroke-dasharray="6 4"/>`+lab(Y(stop),'dn','Stop',usd(stop));
+  if(far){const y=z>0?16:h-12;g+=lab(y,'up',z>0?'TP ↑':'TP ↓',usd(tg))}
+  else g+=`<path d="M${xe} ${Y(tg)}H${R+4}" stroke="${V('up')}" stroke-width="1.5" stroke-dasharray="6 4"/>`+lab(Y(tg),'up','TP',usd(tg));
+  s.innerHTML=g}
+function drawC(){
+  const p=D[cur],s=$('cx');if(!p||!s.clientWidth)return;const c=cs(p[tf]),av=tf==='k'?p.a:[];
+  const f=frame(s,c,Math.min(...c.map(q=>q[2]),...av,0),Math.max(...c.map(q=>q[1]),...av,0),46);let g=f.g;
+  if(av.length)g+=`<polyline points="${av.map((v,i)=>f.X(i)+','+f.Y(v)).join(' ')}" fill="none" stroke="${V('av')}" stroke-width="2"/>`;
+  g+=`<path d="M${f.X(c.length-1)} ${f.Y(0)}H${f.w-42}" stroke="${V('ink')}" stroke-width="1.5"/><text x="${f.w-2}" y="${f.Y(0)+4}" text-anchor="end" fill="${V('ink')}">${p.s}</text>`;
+  s.innerHTML=g}
+const draw=()=>{drawM();drawC()};
+const cnt=()=>Object.keys(A).length;
+const txt=()=>{let s='LEGS-EYE1';D.forEach((p,i)=>{if(i%10===0)s+=' ';s+=A[p.id]?A[p.id].v:'-'});return s};
+function render(){
+  const p=D[cur];if(!p)return;const a=A[p.id],n=cnt(),y=Object.values(A).filter(q=>q.v===1).length;
+  $('side').textContent=p.s;$('side').className=p.s;$('meta').textContent=`رسم ${p.id} من ${D.length}، الساعة ${p.h}:00 بتوقيت الوسيط، الهدف ${(p.T/p.R).toFixed(1)} ضعف الوقف`;
+  $('y').setAttribute('aria-pressed',!!a&&a.v===1);$('n').setAttribute('aria-pressed',!!a&&a.v===0);$('pv').disabled=cur===0;
+  $('ct').textContent=tf==='k'?'ما قبل الشكل: الساعة ومتوسط 20':'ما قبل الشكل: 15 دقيقة';
+  $('bar').setAttribute('aria-valuenow',n);$('bar').firstElementChild.style.width=100*n/D.length+'%';
+  $('sm').textContent=n===D.length?`انتهيت من كل الرسوم (${y} دخول). أرسل الإجابات من الزر أدناه.`:`أجبت عن ${n} من ${D.length}: ${y} أدخل، ${n-y} لا أدخل.`;
+  $('out').value=txt();$('wa').href='https://wa.me/?text='+encodeURIComponent(txt());draw()}
+const go=i=>{cur=Math.max(0,Math.min(D.length-1,i));render()};
+let last=0;
+function ans(v){const now=Date.now();if(!D.length||now-last<350)return;last=now;const id=D[cur].id;A[id]={v,t:now};try{localStorage.setItem(KEY,JSON.stringify(A));st('محفوظ في هذا المتصفح')}catch(e){st('الحفظ لا يعمل. لا تغلق الصفحة قبل الإرسال.')}const nx=D.findIndex((p,i)=>i>cur&&!A[p.id]);nx<0?render():go(nx)}
+$('y').onclick=()=>ans(1);$('n').onclick=()=>ans(0);$('pv').onclick=()=>go(cur-1);
+addEventListener('keydown',e=>{if(e.repeat||e.target.tagName==='TEXTAREA')return;if(e.key==='ArrowRight')ans(1);if(e.key==='ArrowLeft')ans(0)});
+$('lt').onclick=()=>{lines=!lines;$('lt').textContent=lines?'إخفاء الخطوط':'إظهار الخطوط';$('lt').setAttribute('aria-pressed',lines);drawM()};
+for(const [i,k] of[['fk','k'],['fq','q']])$(i).onclick=()=>{tf=k;$('fk').setAttribute('aria-pressed',k==='k');$('fq').setAttribute('aria-pressed',k==='q');render()};
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(txt());$('cp').textContent='تم النسخ'}catch(e){$('out').focus();$('out').select()}};
+const first=()=>{const i=D.findIndex(p=>!A[p.id]);cur=i<0?D.length-1:i};
+const ro=new ResizeObserver(draw);ro.observe($('m1'));ro.observe($('cx'));
+(async()=>{
+  try{D=await(await fetch('shapes.json')).json()}catch(e){st('تعذر تحميل الرسوم. أعد فتح الصفحة.');return}
+  first();render();st(cnt()?'أكملنا من حيث توقفت':'جاهز');
+})();
+}
+</script></body></html>

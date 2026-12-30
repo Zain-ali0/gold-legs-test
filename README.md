@@ -1,5 +1,4 @@
 # فحص شكل الأرجل
 
-40 رسماً لشموع الذهب، والمطلوب الحكم على الشكل: صح أو خطأ.
-
-الصفحة: https://zain-ali0.github.io/gold-legs-test/
+- **اختبار العين (الجديد):** 200 رسم، والقرار لكل رسم: أدخل أو لا أدخل. https://zain-ali0.github.io/gold-legs-test/eye/
+- فحص الشكل (السابق): 40 رسماً. https://zain-ali0.github.io/gold-legs-test/
